@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Courier+Prime&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0f;
+    color: #e8e0d0;
+    font-family: 'Cormorant Garamond', serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+#countdown {
+    display: flex;
+    gap: 2rem;
+}
+
+.unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 80px;
+}
+
+.unit span {
+    font-family: 'Courier Prime', monospace;
+    font-size: 5rem;
+    color: #c9a84c;
+    line-height: 1;
+}
+
+.unit label {
+    font-size: 0.8rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    margin-top: 0.5rem;
+}
+
+input[type="datetime-local"],
+select {
+    background: transparent;
+    border: 1px solid #c9a84c;
+    color: #e8e0d0;
+    padding: 0.6rem 1rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    outline: none;
+    cursor: pointer;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #c9a84c;
+    color: #c9a84c;
+    padding: 0.6rem 2rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #c9a84c;
+    color: #0a0a0f;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 300;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: #e8e0d0;
+    opacity: 0.9;
+}
+
+.separator {
+    font-size: 4rem;
+    color: #c9a84c;
+    opacity: 0.4;
+    margin-bottom: 1rem;
+}

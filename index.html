@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown to Date</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="countdown.js"></script>
+</head>
+<body>
+    <main>
+        <h1>Countdown</h1>
+        <input type="datetime-local" id="targetDateTime">
+        <select id="timezoneSelect"></select>
+        <button id="startBtn">Start Countdown</button>
+        <div id="countdown">
+            <div class="unit">
+                <span id="days">00</span>
+                <label>Days</label>
+            </div>
+            <div class="separator">:</div>
+            <div class="unit">
+                <span id="hrs">00</span>
+                <label>Hours</label>
+            </div>
+            <div class="separator">:</div>
+            <div class="unit">
+                <span id="min">00</span>
+                <label>Minutes</label>
+            </div>
+            <div class="separator">:</div>
+            <div class="unit">
+                <span id="sec">00</span>
+                <label>Seconds</label>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
